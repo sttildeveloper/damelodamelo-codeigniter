@@ -1,7 +1,7 @@
 
 let mode_portrait = false;
-let width_nav_app = "16rem";
-let padding_nav_app = ".6rem 0 .6rem .6rem";
+let width_nav_app = "15.125rem";
+let padding_nav_app = "1.5rem 1rem";
 let position_mobil = "fixed";
 let position_desktop = "relative";
 if (window.innerHeight > window.innerWidth){
