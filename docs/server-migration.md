@@ -5,8 +5,43 @@
 - Repositorio: `sttildeveloper/damelodamelo-codeigniter`.
 - Rama principal: `master`.
 - Cambio de garajes: commit `bcde37a`.
-- No hay un flujo de despliegue versionado en el repositorio. Un `git push` no publica cambios por sí solo.
-- El código de producción no se ha actualizado con el cambio de garajes todavía.
+- El despliegue de producción es manual por SSH; un `git push` no publica cambios por sí solo.
+- El código del cambio de garajes está en la rama desplegada; comprobar el estado de la migración de base de datos por separado.
+
+## Despliegue de la web existente
+
+La web `www.damelodamelo.com` se sirve desde `/home/damelodamelo/public_html` en `srv01.digitalbitsolutions.com` (IP `162.245.189.226`), puerto SSH `9505`, usuario `damelodamelo`. Desde este equipo se usa la llave privada `C:/Users/User/.ssh/damelodamelo_deploy_ed25519`; no incluir su contenido ni otras credenciales en el repositorio.
+
+1. Revisar los cambios, crear el commit y subir la rama `master` a `origin`. Anotar el SHA publicado.
+2. Conectarse desde PowerShell, verificando la identidad SSH del servidor:
+
+   ```powershell
+   ssh -p 9505 -i C:/Users/User/.ssh/damelodamelo_deploy_ed25519 -o IdentitiesOnly=yes damelodamelo@srv01.digitalbitsolutions.com
+   ```
+
+3. En el servidor, revisar el estado y los cambios entrantes antes de aplicarlos:
+
+   ```bash
+   cd /home/damelodamelo/public_html
+   git status --short --branch
+   git fetch origin master
+   git log --oneline HEAD..origin/master
+   git diff --name-only HEAD origin/master
+   git merge-base --is-ancestor HEAD origin/master
+   ```
+
+4. Si el último comando termina correctamente y los cambios entrantes no pisan archivos locales, actualizar sin crear un merge commit:
+
+   ```bash
+   git merge --ff-only origin/master
+   git rev-parse HEAD
+   git status --short --branch
+   ```
+
+   Confirmar que el SHA coincide con el publicado. Si hay divergencia o conflictos con archivos locales, detenerse e investigarlos. No usar `reset --hard`, `git clean` ni sobrescribir datos de producción.
+5. Verificar la web pública, los recursos modificados y los flujos afectados. Si cambia un CSS o JavaScript servido a través de caché, actualizar la versión de su URL en la vista correspondiente y comprobar el recurso público. Para cambios que requieran migraciones, revisar y ejecutar el procedimiento de base de datos específico antes de darlos por completados; el `git merge` no ejecuta migraciones.
+
+El servidor tiene modificaciones locales deliberadas en `.htaccess` y archivos locales como `.user.ini`, `php.ini` y `error_log`. Preservarlos, junto con `.env`, los archivos subidos y los datos de `writable`. No asumir que una migración de base de datos se ha aplicado solo porque su archivo esté desplegado.
 
 ## Cambio funcional: formulario de garaje
 
@@ -71,6 +106,6 @@ Antes de cambiar DNS o publicar la nueva instancia:
 10. Validar inicio de sesión, alta y edición de un garaje con una medida decimal, búsqueda, subida de imágenes y envío de correo.
 11. Cambiar DNS o el proxy inverso al nuevo servidor y conservar el servidor anterior disponible para rollback durante la ventana acordada.
 
-## Datos que faltan para ejecutar la migración
+## Datos que faltan para una migración a otro servidor
 
-Para realizar el despliegue o migración real aún hace falta definir el proveedor/servidor destino y facilitar una vía de acceso autorizada: SSH, panel de hosting o una integración de despliegue. Las credenciales y secretos deben residir solo en el gestor de secretos o en el `.env` del servidor.
+Para migrar a una instancia distinta aún hace falta definir el servidor destino y su acceso autorizado. Las credenciales y secretos deben residir solo en el gestor de secretos o en el `.env` del servidor.

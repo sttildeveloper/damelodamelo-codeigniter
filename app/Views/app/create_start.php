@@ -1,6 +1,6 @@
 <?= $this->extend("layouts/nav") ?>
 <?= $this->section("css") ?>
-<link rel="stylesheet" href="<?= base_url()."css/app/create_start.css?v=ea3941f" ?>">
+<link rel="stylesheet" href="<?= base_url()."css/app/create_start.css?v=2" ?>">
 <?= $this->endSection() ?>
 
 <?= $this->section("body") ?>
@@ -26,7 +26,7 @@
         <div class="options-container">
             <a href="<?= site_url("post/create_form/1"); ?>" class="ctn-img card">
                 <div class="container-main-img">
-                    <img src="<?= base_url()."img/casa-1.webp" ?>" alt="">
+                    <svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><path d="M3 19 20 5l17 14M7 16v19h26V16M16 35V24h8v11"/></svg>
                 </div>
                 <footer class="card-footer">
                     <span class="card-footer-item">Casa o chalet</span>
@@ -34,7 +34,7 @@
             </a>
             <a href="<?= site_url("post/create_form/15"); ?>" class="ctn-img card">
                 <div class="container-main-img">
-                    <img src="<?= base_url()."img/casa-rustica.png" ?>" alt="">
+                    <svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><path d="M2 19 17 7l13 11M6 16v19h22V16M14 35V24h7v11M23 12V6h4v9M34 35V23M34 24c-7 0-5-7 0-12 5 5 7 12 0 12Z"/></svg>
                 </div>
                 <footer class="card-footer">
                     <span class="card-footer-item">Casa rústica</span>
@@ -42,7 +42,7 @@
             </a>
             <a href="<?= site_url("post/create_form/13"); ?>" class="ctn-img card">
                 <div class="container-main-img">
-                    <img src="<?= base_url()."img/piso-icon.png" ?>" alt="">
+                    <svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><path d="M5 35h30M9 35V5h22v30M15 11h3m5 0h3m-11 6h3m5 0h3m-11 6h3m5 0h3M17 35v-6h6v6"/></svg>
                 </div>
                 <footer class="card-footer">
                     <span class="card-footer-item">Piso</span>
@@ -50,7 +50,7 @@
             </a>
             <a href="<?= site_url("post/create_form/4"); ?>" class="ctn-img card">
                 <div class="container-main-img">
-                    <img src="<?= base_url()."img/nave-local-icon.avif" ?>" alt="">
+                    <svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><path d="M5 15 8 6h24l3 9M5 15h30v3a4 4 0 0 1-7 2 4 4 0 0 1-8 0 4 4 0 0 1-8 0 4 4 0 0 1-7-2v-3ZM8 22v13h24V22M12 35v-9h7v9m5-9h5v5h-5z"/></svg>
                 </div>
                 <footer class="card-footer">
                     <span class="card-footer-item">Local o nave</span>
@@ -58,7 +58,7 @@
             </a>
             <a href="<?= site_url("post/create_form/14"); ?>" class="ctn-img card">
                 <div class="container-main-img">
-                    <img src="<?= base_url()."img/garaje-icon.png" ?>" alt="">
+                    <svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><path d="M3 35h34M5 35V15L20 6l15 9v20M10 35V20h20v15M10 25h20m-20 5h20"/></svg>
                 </div>
                 <footer class="card-footer">
                     <span class="card-footer-item">Garaje</span>
@@ -66,7 +66,7 @@
             </a>
             <a href="<?= site_url("post/create_form/9"); ?>" class="ctn-img card">
                 <div class="container-main-img">
-                    <img src="<?= base_url()."img/pueblo-terreno_1.avif" ?>" alt="">
+                    <svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><path d="m3 27 17-9 17 9-17 9L3 27ZM20 5v25m0-25 9 4-9 4"/></svg>
                 </div>
                 <footer class="card-footer">
                     <span class="card-footer-item">Terreno</span>
