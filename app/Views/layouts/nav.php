@@ -6,7 +6,7 @@
     <title>Dámelo Dámelo</title>
     <link rel="shortcut icon" href="<?= base_url()."img/damelo_damelo_icon.webp" ?>" type="image/x-icon">
     <link rel="stylesheet" href="<?= base_url()."css/libraries/bulma.css" ?>">
-    <link rel="stylesheet" href="<?= base_url()."css/app/nav.css" ?>">
+    <link rel="stylesheet" href="<?= base_url()."css/app/nav.css?v=ea3941f" ?>">
     <?= $this->renderSection("css") ?>
 </head>
 <body>
@@ -108,7 +108,7 @@
         </div>
     </div>
     <script src="<?= base_url()."js/libraries/bulma.modal.min.js" ?>"></script>
-    <script src="<?= base_url()."js/nav_app.js" ?>"></script>
+    <script src="<?= base_url()."js/nav_app.js?v=ea3941f" ?>"></script>
     <?= $this->renderSection("js") ?>
 </body>
 </html>

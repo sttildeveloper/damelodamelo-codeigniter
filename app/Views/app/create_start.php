@@ -1,6 +1,6 @@
 <?= $this->extend("layouts/nav") ?>
 <?= $this->section("css") ?>
-<link rel="stylesheet" href="<?= base_url()."css/app/create_start.css" ?>">
+<link rel="stylesheet" href="<?= base_url()."css/app/create_start.css?v=ea3941f" ?>">
 <?= $this->endSection() ?>
 
 <?= $this->section("body") ?>
