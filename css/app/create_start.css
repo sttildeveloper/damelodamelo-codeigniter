@@ -68,14 +68,12 @@
     outline: 2px solid #087981;
     outline-offset: 3px;
 }
-.container-main .container-message .options-container .ctn-img svg{
-    width: 2.5rem;
-    height: 2.5rem;
-    fill: none;
-    stroke: currentColor;
-    stroke-width: 2;
-    stroke-linecap: round;
-    stroke-linejoin: round;
+.container-main .container-message .options-container .ctn-img img{
+    display: block;
+    width: 9rem;
+    max-width: 100%;
+    height: auto;
+    border-radius: .6rem;
 }
 .container-main .container-message .options-container .ctn-img .container-main-img{
     width: auto;
@@ -114,5 +112,8 @@
 @media screen and (max-width: 540px) {
     .container-main .container-message .options-container{
         grid-template-columns: 1fr;
+    }
+    .container-main .container-message .options-container .ctn-img img{
+        width: 7rem;
     }
 }
