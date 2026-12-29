@@ -85,14 +85,14 @@
         </div>
         <aside class="selection-help" aria-labelledby="selection-help-title">
             <h2 id="selection-help-title">Ten a mano</h2>
-            <p>Para publicar cualquier tipo de propiedad necesitar?s:</p>
+            <p>Para publicar cualquier tipo de propiedad necesitarás:</p>
             <ul>
-                <li>Localidad y nombre de la v?a</li>
-                <li>Operaci?n: alquiler o venta</li>
-                <li>T?tulo y descripci?n del anuncio</li>
-                <li>Imagen de portada e im?genes adicionales</li>
+                <li>Localidad y nombre de la vía</li>
+                <li>Operación: alquiler o venta</li>
+                <li>Título y descripción del anuncio</li>
+                <li>Imagen de portada e imágenes adicionales</li>
             </ul>
-            <p>Seg?n el inmueble y la operaci?n, el formulario puede solicitar otros datos.</p>
+            <p>Según el inmueble y la operación, el formulario puede solicitar otros datos.</p>
         </aside>
         </div>
     </div>
