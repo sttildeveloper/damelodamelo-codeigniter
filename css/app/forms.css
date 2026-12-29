@@ -317,3 +317,34 @@ body{
         grid-template-columns: 1fr;
     }
 }
+/* Help alongside the property creation form. */
+.property-form-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 19rem;
+    gap: 1.5rem;
+    align-items: start;
+    width: 100%;
+}
+.property-form-layout > .container-main {
+    min-width: 0;
+    height: auto;
+}
+.property-form-help {
+    position: sticky;
+    top: 1rem;
+    padding: 1.5rem;
+    border: 1px solid #d8e2e5;
+    border-radius: .9rem;
+    background: #fff;
+    color: #48566a;
+    box-shadow: 0 1px 2px rgba(20, 42, 59, .04);
+}
+.property-form-help h2 { margin: 0 0 .6rem; color: #1d234c; font-size: 1.2rem; font-weight: 800; }
+.property-form-help p { margin: 0 0 .8rem; }
+.property-form-help-list { margin: 0; padding-left: 1.2rem; }
+.property-form-help-list li { margin-bottom: .45rem; }
+.property-form-help .property-form-help-note { margin: 1rem 0 0; font-size: .85rem; }
+@media screen and (max-width: 900px) {
+    .property-form-layout { grid-template-columns: minmax(0, 1fr); }
+    .property-form-help { position: static; grid-row: 1; }
+}
