@@ -1,6 +1,6 @@
 <?= $this->extend("layouts/nav") ?>
 <?= $this->section("css") ?>
-<link rel="stylesheet" href="<?= base_url()."css/app/forms.css?v=2" ?>">
+<link rel="stylesheet" href="<?= base_url()."css/app/forms.css" ?>">
 <link rel="stylesheet" href="<?= base_url()."css/app/map_address.css" ?>">
 <link rel="stylesheet" href="<?= base_url()."css/ui/input_text.css" ?>">
 <link rel="stylesheet" href="<?= base_url()."css/ui/input_radio.css" ?>">
@@ -13,7 +13,6 @@
     <div class="container-title-page">
         <h2>Complete los datos para registrar &raquo; <span>Garaje</span></h2>
     </div>
-    <div class="property-form-layout">
     <div class="container-main">
         <input type="hidden" name="type" value="14">
 
@@ -529,8 +528,6 @@
             <button class="button container-button-save" type="submit">Guardar y publicar anuncio</button>
         </div>
     </div>
-    <?= view('app/partials/property_form_help') ?>
-    </div>
 </form>
 <div class="modal" id="modal-view-map-select">
     <div class="modal-background"></div>
@@ -672,5 +669,4 @@
 <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyAQ9aTmLYmJ84QUaEplrc5K5txuYWN9DpI&libraries=places"></script>
 <script src="<?= base_url("js/google_maps.js") ?>"></script>
 
-<script src="<?= base_url("js/property_form_help.js?v=1") ?>" defer></script>
 <?= $this->endSection() ?>
